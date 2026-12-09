@@ -2,7 +2,7 @@
 
 # Site Settings
 title: "Polymode Inc."
-description: "先進技術で未来を創造する"
+description: "業務システム・Webアプリの受託開発、業務効率化支援、AI導入支援。株式会社Polymode。"
 url: "https://polymode.jp"
 baseurl: ""
 
@@ -23,12 +23,15 @@ baseurl: ""
 company:
   name: "株式会社Polymode"
   name_en: "Polymode Inc."
-  representative: "宮澤 快(みやざわ かい)"
-  tagline: "先進技術で未来を創造する"
-  tagline_sub: "テクノロジーカンパニー"
+  representative: "宮澤 快(みやざわ かい)"   # 電子公告（ir/）が使う。変えない
+  representative_name: "宮澤 快"
+  representative_kana: "みやざわ かい"
   established: "2025年9月24日"
   capital: "100万円"
-  address: "〒 150-0044 東京都渋谷区円山町5番3号 MIEUX渋谷ビル8階"
+  address: "〒 150-0044 東京都渋谷区円山町5番3号 MIEUX渋谷ビル8階"   # 電子公告（ir/）が使う。変えない
+  postal: "〒150-0044"
+  address_line: "東京都渋谷区円山町5番3号 MIEUX渋谷ビル8階"
+  business: "業務システム・Webアプリの受託開発、業務効率化の支援、LLM を中心とした AI システムの企画・開発・運用、AI 導入の支援"
   location: "日本"
 
 # Contact
@@ -40,6 +43,7 @@ contact:
 markdown: kramdown
 exclude:
   - README.md
+  - CLAUDE.md
   - Gemfile
   - Gemfile.lock
 
