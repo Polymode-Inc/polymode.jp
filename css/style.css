@@ -286,6 +286,7 @@ footer .copy-r{width:100%}
 @media (max-width:900px){
   .hero.subpage{height:auto;--w:110px;--w2:80px;--bo:56px}
   .hero.subpage .stage{height:260px}
+  .copy .sub,h2,h3{word-break:normal}
   #flow .steps,#kaizen .steps{grid-column:1}
   .steps4 > li{grid-template-columns:36px minmax(0,1fr)}
 }
